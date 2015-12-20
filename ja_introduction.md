@@ -2,11 +2,11 @@
 
 これ
 
-![bots_integration](../img/bot.png)
+![bots_integration](img/bot.png)
 
 このトークンを後で使用する.
 
-![token](../img/token.png)
+![token](img/token.png)
 
 ###2. Slack bot用のプロジェクトを作る
 
@@ -53,6 +53,6 @@ $ bundle exec exe/testbot
 
 ###6. 話しかける
 
-![test](../img/slatan_invitation.png)
+![test](img/slatan_invitation.png)
 
 簡単な疎通ができる.
