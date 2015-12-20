@@ -1,1 +1,1 @@
-#SlatanRuby gem for creating Slack bot easily and flexibly.* [日本語](japanese/index.md)
+#SlatanRuby gem for creating Slack bot easily and flexibly.* [日本語](ja_index.md)

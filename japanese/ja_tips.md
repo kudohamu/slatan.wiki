@@ -1,6 +1,6 @@
 ####Ear.register
 
-ブロックを渡すと返り値がtrueのときのみhearメソッドを読みだす  
+ブロックを指定して呼び出した場合はブロックの返り値がtrueの場合のみhearメソッドを呼び出す
 
 ```ruby
 Slatan::Ear.register AllHear.new
